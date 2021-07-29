@@ -173,6 +173,8 @@ Specifications of the 5V regulator:12V to 5V, 2A.
 ## Link for the files and assembly:
 https://github.com/M-Division-2020-2021-Even/Repo_03/blob/main/expo%20file%20(3).zip
 
+google drive link:https://drive.google.com/file/d/1Yb4wlM67WoRHFL--yz5GL97HsKihcRN8/view?usp=sharing
+
 ***
 
 ## Exploded view of the model
