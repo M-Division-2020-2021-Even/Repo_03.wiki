@@ -4,15 +4,15 @@
 ### Type of item being sorted: "Wooden Block"
 ![](https://github.com/M-Division-2020-2021-Even/Repo_03/blob/main/wiki_images/Wood%20block.PNG)
 
-### 1.1.2 Handling unit: Reserve
+### 1.1.2  Reserve
 
 ![](https://github.com/M-Division-2020-2021-Even/Repo_03/blob/main/wiki_images/011.PNG)
 
-### 1.1.3 Indication Unit: LCD display
+### 1.1.3  LCD display
 
 ![](https://github.com/M-Division-2020-2021-Even/Repo_03/blob/main/wiki_images/l.PNG)
 
-### 1.1.4 Sorting unit: Conveyor belt
+### 1.1.4 Conveyor belt
 
 ![](https://github.com/M-Division-2020-2021-Even/Repo_03/blob/main/wiki_images/conveyor.PNG)
 
@@ -22,7 +22,7 @@
 
 ![](https://github.com/M-Division-2020-2021-Even/Repo_03/blob/main/wiki_images/arduino.PNG)
 
-### 1.1.6 Packaging unit:Packaging Box
+### 1.1.6 Packaging Box
 ![](https://github.com/M-Division-2020-2021-Even/Repo_03/blob/main/wiki_images/ghn.PNG)
 
 ### 1.1.7 Servo Motor
