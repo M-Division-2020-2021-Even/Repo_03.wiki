@@ -81,14 +81,15 @@ https://drive.google.com/file/d/1MniMlWkqbaOpP5yFLB9BB1rl4PNCdnZI/view?usp=shari
 ### 1.2.2 Servo Motor
 ![](https://github.com/M-Division-2020-2021-Even/Repo_03/blob/main/wiki_images/A%20motor.PNG)
 
+Circuit simulation link:https://www.tinkercad.com/things/5kizdcxFGTJ-fantabulous-snicket-trug/editel?sharecode=NhUo64LmtqF8di1x53HTKLjgUfGpvzx0zjn5lv1kAtY
+
 ### 1.2.3 Ultrasonic Sensor
 ![](https://github.com/M-Division-2020-2021-Even/Repo_03/blob/main/wiki_images/Ultrasonic%20sensor.PNG)
 
 ### 1.2.4 Final Circuit Assembly
 ![](https://github.com/M-Division-2020-2021-Even/Repo_03/blob/main/wiki_images/ad.PNG)
 
-Final circuit simulation:https://www.tinkercad.com/things/2VtE50DyLVz-reading-values/editel?sharecode=5MjpKCKSOMSVr9r45zm-qDvS43blg1gihu0xgGI0Ud4
-
+Final circuit simulation:https://www.tinkercad.com/things/2VtE50DyLVz-reading-values/editel?sharecode=-JtjSCzo0i1oQM4U-3sDPcjQ9BR9W4KaldXtFMovcWc
 
 ***
 
